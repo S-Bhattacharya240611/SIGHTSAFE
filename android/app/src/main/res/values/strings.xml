@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SIGHTSAFE</string>
+    <string name="camera_permission_required">Camera permission is required for assistive vision</string>
+</resources>

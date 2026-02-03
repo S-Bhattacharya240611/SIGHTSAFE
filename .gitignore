@@ -1,0 +1,45 @@
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+*.log
+*.tmp
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK files
+*.apk
+
+# Node modules (if any)
+node_modules/
+package-lock.json
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Test files
+test_*.cpp
+test_*.js
+test_*.exe
+
+# Build outputs
+android/app/build/
+android/build/
+android/.gradle/
+*.keystore
+
+# Sensitive files
+*.jks
+keystore.properties
